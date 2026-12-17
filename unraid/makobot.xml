@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <Container version="2">
-  <Name>MakoBot</Name>
+  <Name>makobot</Name>
   <Repository>ghcr.io/boose77/makobot:latest</Repository>
   <Registry>https://github.com/Boose77/makobot/pkgs/container/makobot</Registry>
   <Shell>sh</Shell>
@@ -9,9 +9,9 @@
   <Project>https://github.com/Boose77/makobot</Project>
   <ReadMe>https://github.com/Boose77/makobot#readme</ReadMe>
   <Category>Tools: Other:</Category>
-  <TemplateURL>https://raw.githubusercontent.com/Boose77/Mako/main/unraid/makobot.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/Boose77/Mako/main/makobot.png</Icon>
-  <Overview>MakoBot, the Discord bot for the Mako server: BreakPot, rupee wallets, Mako's Marketplace, titles, name colors, keyword reactions and holiday posts, with a web dashboard for logs, stats, owner actions and posting as Mako.</Overview>
+  <TemplateURL>https://raw.githubusercontent.com/Boose77/mako/main/unraid/makobot.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Boose77/mako/main/makobot.png</Icon>
+  <Overview>makobot, the Discord bot for the Mako server: BreakPot, rupee wallets, Mako's Marketplace, titles, name colors, keyword reactions and holiday posts, with a web dashboard for logs, stats, owner actions and posting as Mako.</Overview>
   <Requires>Fill in the **Discord bot token** and **Server ID**. Set a **Dashboard password** (8+ characters) to turn on the web dashboard; leave it empty to keep it off. **Data** holds the database, nightly backups and channel setup; **Logs** holds the log files; **Config** can hold your own status_messages.json. Keep the dashboard port on your home network: don't forward it on your router.</Requires>
   <Description/>
   <MyIP/>
@@ -27,7 +27,7 @@
   <Config Name="Logs" Target="/logs" Default="/mnt/user/appdata/makobot/logs" Mode="rw" Description="Log files" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/makobot/logs</Config>
   <Config Name="Config" Target="/config" Default="/mnt/user/appdata/makobot/config" Mode="rw" Description="Optional: your own status_messages.json" Type="Path" Display="advanced" Required="false" Mask="false">/mnt/user/appdata/makobot/config</Config>
   <Config Name="Time zone" Target="TZ" Default="America/New_York" Mode="" Description="Time zone for log times" Type="Variable" Display="advanced" Required="false" Mask="false">America/New_York</Config>
-  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID MakoBot runs as (99 = nobody on Unraid)" Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
-  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID MakoBot runs as (100 = users on Unraid)" Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID makobot runs as (99 = nobody on Unraid)" Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID makobot runs as (100 = users on Unraid)" Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
   <Config Name="UMASK" Target="UMASK" Default="022" Mode="" Description="Permissions mask for new files" Type="Variable" Display="advanced" Required="false" Mask="false">022</Config>
 </Container>
