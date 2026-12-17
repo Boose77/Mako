@@ -15,13 +15,9 @@ breakpot/   pot, guard-house
 engrams/    zelda, zelda-exotic, destiny, destiny-exotic, mystery
 events/     cayde.jpg, birthday, dennis.gif
 items/      wallet
-branding/   makobot (the Unraid icon)
+branding/   makobot.png (the Unraid icon), makobot.svg
 unraid/     makobot.xml (Unraid template)
 ```
-
-The old names (the images in the top folder, `ootitems/`, and the
-`engrams/*engram.png` files) are kept only until the running bot uses the new
-ones.
 
 ## About the images
 
