@@ -11,7 +11,7 @@
   <Category>Tools: Other:</Category>
   <TemplateURL>https://raw.githubusercontent.com/Boose77/mako/main/unraid/makobot.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/Boose77/mako/main/branding/makobot.png</Icon>
-  <Overview>makobot, the Discord bot for the Mako server: BreakPot, rupee wallets, Mako's Marketplace, titles, name colors, keyword reactions and holiday posts, with a web dashboard for logs, stats, owner actions and posting as Mako.</Overview>
+  <Overview>Private: makobot runs only in the Mako server, and its image is not public. makobot, the Discord bot for the Mako server: BreakPot, rupee wallets, Mako's Marketplace, titles, name colors, keyword reactions and holiday posts, with a web dashboard for logs, stats, owner actions and posting as Mako.</Overview>
   <Requires>Fill in the **Discord bot token** and **Server ID**. Set a **Dashboard password** (8+ characters) to turn on the web dashboard; leave it empty to keep it off. **Data** holds the database, nightly backups and channel setup; **Logs** holds the log files; **Config** can hold your own status_messages.json. Keep the dashboard port on your home network: don't forward it on your router.</Requires>
   <Description/>
   <MyIP/>
