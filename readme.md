@@ -13,7 +13,7 @@ images from public links, so they live here.
 rupees/     green, blue, red, purple, silver, gold, rupoor, gold-shine.gif
 breakpot/   pot, guard-house
 engrams/    zelda, zelda-exotic, destiny, destiny-exotic, mystery
-events/     cayde.jpg, birthday
+events/     cayde.jpg, birthday, dennis.gif
 items/      wallet
 branding/   makobot (the Unraid icon)
 unraid/     makobot.xml (Unraid template)
